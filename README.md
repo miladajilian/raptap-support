@@ -3,6 +3,8 @@
 Thanks for playing **Raptap**, the dino counting party game!
 We're here to help with questions, feedback or problems.
 
+**Other languages:** [Español](es/README.md) · [Français](fr/README.md) · [Deutsch](de/README.md) · [Italiano](it/README.md) · [Português (Brasil)](pt-BR/README.md) · [Português (Portugal)](pt-PT/README.md) · [Nederlands](nl/README.md) · [Svenska](sv/README.md) · [Dansk](da/README.md) · [Norsk](nb/README.md) · [Polski](pl/README.md) · [Türkçe](tr/README.md) · [Русский](ru/README.md) · [日本語](ja/README.md) · [한국어](ko/README.md) · [简体中文](zh-Hans/README.md) · [繁體中文](zh-Hant/README.md) · [العربية](ar/README.md)
+
 ---
 
 ## 📩 Contact Support
@@ -33,9 +35,9 @@ The fastest correct count wins the round. Babies, Triceratops, Raptors and Long-
 Get Ready screen to see what counts.
 
 **What's free?**
-- **Solo:** the whole Adventure and Solo Stampede, unlimited.
-- **Duel:** free games every day.
-- **Survival** and **two-player Stampede:** a few free games to try them.
+- **Adventure:** chapters 1–3 (levels 1–15), and **Solo Stampede**, unlimited.
+- **Duel:** 3 free games every day.
+- **Survival** and **two-player Stampede:** 1 free game of each every day.
 
 One purchase, **Unlock everything**, removes every limit forever. No ads, no subscription.
 

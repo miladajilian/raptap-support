@@ -2,6 +2,8 @@
 
 _Last updated: November 19, 2026_
 
+**Other languages:** [Español](es/privacy-policy.md) · [Français](fr/privacy-policy.md) · [Deutsch](de/privacy-policy.md) · [Italiano](it/privacy-policy.md) · [Português (Brasil)](pt-BR/privacy-policy.md) · [Português (Portugal)](pt-PT/privacy-policy.md) · [Nederlands](nl/privacy-policy.md) · [Svenska](sv/privacy-policy.md) · [Dansk](da/privacy-policy.md) · [Norsk](nb/privacy-policy.md) · [Polski](pl/privacy-policy.md) · [Türkçe](tr/privacy-policy.md) · [Русский](ru/privacy-policy.md) · [日本語](ja/privacy-policy.md) · [한국어](ko/privacy-policy.md) · [简体中文](zh-Hans/privacy-policy.md) · [繁體中文](zh-Hant/privacy-policy.md) · [العربية](ar/privacy-policy.md)
+
 ---
 
 ## 1. Information We Do Not Collect
