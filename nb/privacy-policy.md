@@ -24,6 +24,8 @@ Fremgang, rekorder og innstillinger blir hos deg:
 - **Fremgang og rekorder** (eventyrbrett, beste tider, Stormløp-rekord, spillhistorikk, brukte gratisspill) lagres
   på enheten og, hvis du bruker iCloud, i **din egen private iCloud-database**, slik at de vises på de andre
   enhetene dine. Det håndteres av Apple; vi kan ikke se det.
+- **Spillere og turneringer** du lagrer (navnene du skriver, dinofjesene du velger, turneringstrær og resultater)
+  lagres på samme måte: på enheten din og i din egen private iCloud-database. Vi kan ikke se dem.
 
 ---
 

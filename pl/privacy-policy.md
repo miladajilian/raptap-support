@@ -24,6 +24,8 @@ Postęp, rekordy i ustawienia zostają u ciebie:
 - **Postęp i rekordy** (poziom Przygody, najlepsze czasy, rekord Szarży, historia gier, wykorzystane darmowe gry)
   są zapisywane na urządzeniu oraz, jeśli używasz iCloud, w **twojej prywatnej bazie iCloud**, aby pojawiały się na
   innych urządzeniach. Zajmuje się tym Apple; my nie mamy do nich dostępu.
+- **Gracze i turnieje**, które zapisujesz (wpisane imiona, wybrane dinozaurowe buzie, drabinki i wyniki turniejów),
+  są przechowywane tak samo: na twoim urządzeniu i w twojej prywatnej bazie iCloud. Nie mamy do nich dostępu.
 
 ---
 

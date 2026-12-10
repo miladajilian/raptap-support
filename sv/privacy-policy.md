@@ -24,6 +24,8 @@ Dina framsteg, rekord och inställningar stannar hos dig:
 - **Framsteg och rekord** (äventyrsnivå, bästa tider, Rusningsrekord, spelhistorik, använda gratisspel) sparas på
   din enhet och, om du använder iCloud, i **din egen privata iCloud-databas** så att de syns på dina andra enheter.
   Det sköts av Apple; vi kan inte se det.
+- **Spelare och turneringar** som du sparar (namnen du skriver, dinoansiktena du väljer, spelträd och resultat)
+  sparas på samma sätt: på din enhet och i din egen privata iCloud-databas. Vi kan inte se dem.
 
 ---
 

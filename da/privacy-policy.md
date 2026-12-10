@@ -24,6 +24,8 @@ Dine fremskridt, rekorder og indstillinger bliver hos dig:
 - **Fremskridt og rekorder** (Eventyr-bane, bedste tider, Stormløbsrekord, spilhistorik, brugte gratis spil) gemmes
   på din enhed og, hvis du bruger iCloud, i **din egen private iCloud-database**, så de vises på dine andre enheder.
   Det står Apple for; vi kan ikke se det.
+- **Spillere og turneringer**, du gemmer (navnene, du skriver, dinoansigterne, du vælger, turneringstræer og
+  resultater), gemmes på samme måde: på din enhed og i din egen private iCloud-database. Vi kan ikke se dem.
 
 ---
 

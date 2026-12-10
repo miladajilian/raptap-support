@@ -1,6 +1,6 @@
 # 🦖 Raptap – Privacy Policy
 
-_Last updated: November 19, 2026_
+_Last updated: December 10, 2026_
 
 **Other languages:** [Español](es/privacy-policy.md) · [Français](fr/privacy-policy.md) · [Deutsch](de/privacy-policy.md) · [Italiano](it/privacy-policy.md) · [Português (Brasil)](pt-BR/privacy-policy.md) · [Português (Portugal)](pt-PT/privacy-policy.md) · [Nederlands](nl/privacy-policy.md) · [Svenska](sv/privacy-policy.md) · [Dansk](da/privacy-policy.md) · [Norsk](nb/privacy-policy.md) · [Polski](pl/privacy-policy.md) · [Türkçe](tr/privacy-policy.md) · [Русский](ru/privacy-policy.md) · [日本語](ja/privacy-policy.md) · [한국어](ko/privacy-policy.md) · [简体中文](zh-Hans/privacy-policy.md) · [繁體中文](zh-Hant/privacy-policy.md) · [العربية](ar/privacy-policy.md)
 
@@ -26,6 +26,8 @@ Your progress, records and settings stay with you:
 - **Progress and records** (Adventure level, best times, Stampede best, match history, free plays used) are stored
   on your device and, if you use iCloud, in **your own private iCloud database** so they appear on your other
   devices. This is handled by Apple; we cannot see it.
+- **Players and tournaments** you save (the names you type, the dino faces you pick, tournament brackets and
+  results) are stored the same way: on your device and in your own private iCloud database. We cannot see them.
 
 ---
 

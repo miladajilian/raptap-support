@@ -24,6 +24,8 @@ O teu progresso, recordes e definições ficam contigo:
 - O **progresso e os recordes** (nível da Aventura, melhores tempos, recorde da Debandada, histórico de jogos, jogos
   grátis usados) ficam no teu dispositivo e, se usares o iCloud, na **tua própria base de dados privada do iCloud**,
   para aparecerem nos teus outros dispositivos. Isso é tratado pela Apple; nós não temos acesso.
+- **Jogadores e torneios** que guardas (os nomes que escreves, as caras de dino que escolhes, quadros e resultados
+  de torneios) são guardados da mesma forma: no teu dispositivo e na tua própria base de dados privada do iCloud. Não os conseguimos ver.
 
 ---
 

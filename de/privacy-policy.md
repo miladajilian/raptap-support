@@ -24,6 +24,8 @@ Fortschritt, Rekorde und Einstellungen bleiben bei dir:
 - **Fortschritt und Rekorde** (Abenteuer-Level, Bestzeiten, Stampede-Rekord, Spielverlauf, genutzte Gratis-Spiele)
   werden auf deinem Gerät und, wenn du iCloud nutzt, in **deiner eigenen privaten iCloud-Datenbank** gespeichert,
   damit sie auf deinen anderen Geräten erscheinen. Das übernimmt Apple; wir können sie nicht sehen.
+- **Spieler und Turniere**, die du speicherst (die Namen, die du eingibst, die Dino-Gesichter, Turnierbäume und
+  Ergebnisse), werden genauso gespeichert: auf deinem Gerät und in deiner eigenen privaten iCloud-Datenbank. Wir können sie nicht sehen.
 
 ---
 

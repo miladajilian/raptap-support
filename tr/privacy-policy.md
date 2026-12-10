@@ -24,6 +24,8 @@ saklamaz ve paylaşmaz.
 - **İlerleme ve rekorlar** (Macera seviyesi, en iyi süreler, Hücum rekoru, oyun geçmişi, kullanılan ücretsiz oyunlar)
   cihazında ve iCloud kullanıyorsan diğer cihazlarında görünmeleri için **kendi özel iCloud veritabanında** saklanır.
   Bunu Apple yönetir; biz göremeyiz.
+- Kaydettiğin **oyuncular ve turnuvalar** (yazdığın adlar, seçtiğin dino yüzleri, turnuva tabloları ve sonuçlar)
+  aynı şekilde saklanır: cihazında ve kendi özel iCloud veritabanında. Biz bunları göremeyiz.
 
 ---
 

@@ -24,6 +24,8 @@ Progressi, record e impostazioni restano tuoi:
 - **Progressi e record** (livello dell’Avventura, tempi migliori, record della Carica, storico delle partite,
   partite gratis usate) sono salvati sul dispositivo e, se usi iCloud, nel **tuo database iCloud privato**, così
   compaiono sugli altri dispositivi. Se ne occupa Apple; noi non possiamo vederli.
+- **Giocatori e tornei** che salvi (i nomi che scrivi, le facce da dino che scegli, tabelloni e risultati dei
+  tornei) sono salvati allo stesso modo: sul tuo dispositivo e nel tuo database iCloud privato. Noi non possiamo vederli.
 
 ---
 

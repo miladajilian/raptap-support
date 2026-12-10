@@ -24,6 +24,8 @@ Ta progression, tes records et tes réglages restent chez toi :
 - La **progression et les records** (niveau d’Aventure, meilleurs temps, record de Ruée, historique des parties,
   parties gratuites utilisées) sont stockés sur ton appareil et, si tu utilises iCloud, dans **ta propre base iCloud
   privée** pour apparaître sur tes autres appareils. C’est Apple qui s’en charge ; nous n’y avons pas accès.
+- **Joueurs et tournois** que tu enregistres (les noms que tu tapes, les têtes de dino choisies, les tableaux et
+  résultats de tournois) sont stockés de la même façon : sur ton appareil et dans ta propre base iCloud privée. Nous ne pouvons pas les voir.
 
 ---
 

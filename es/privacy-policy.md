@@ -24,6 +24,8 @@ Tu progreso, tus récords y tus ajustes son tuyos:
 - El **progreso y los récords** (nivel de Aventura, mejores tiempos, récord de Estampida, historial de partidas,
   partidas gratis usadas) se guardan en tu dispositivo y, si usas iCloud, en **tu propia base de datos privada de
   iCloud** para que aparezcan en tus otros dispositivos. De eso se encarga Apple; nosotros no podemos verlo.
+- **Jugadores y torneos** que guardas (los nombres que escribes, las caras de dino que eliges, los cuadros y
+  resultados de torneos) se guardan igual: en tu dispositivo y en tu propia base de datos privada de iCloud. No podemos verlos.
 
 ---
 

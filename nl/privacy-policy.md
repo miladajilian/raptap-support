@@ -24,6 +24,8 @@ Je voortgang, records en instellingen blijven bij jou:
 - **Voortgang en records** (Avontuur-level, beste tijden, Stormloop-record, gespeelde potjes, gebruikte gratis potjes)
   worden op je apparaat bewaard en, als je iCloud gebruikt, in **je eigen privé-iCloud-database**, zodat ze op je
   andere apparaten verschijnen. Apple regelt dat; wij kunnen het niet zien.
+- **Spelers en toernooien** die je bewaart (de namen die je typt, de dinogezichten die je kiest, toernooischema's
+  en uitslagen) worden net zo bewaard: op je apparaat en in je eigen privé-iCloud-database. Wij kunnen ze niet zien.
 
 ---
 
