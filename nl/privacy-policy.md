@@ -12,7 +12,6 @@ e-mailadressen, telefoonnummers of locatie.
 We:
 - tonen **geen** reclame
 - volgen je **niet** binnen of buiten de app
-- verzamelen **geen** analyse- of gedragsgegevens
 - gebruiken **niet** je contacten, camera, microfoon of foto’s
 
 ---

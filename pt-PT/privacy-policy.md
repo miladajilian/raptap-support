@@ -12,7 +12,6 @@ telefone ou localização.
 **Não**:
 - Mostramos anúncios
 - Seguimos a tua atividade dentro ou fora da app
-- Recolhemos dados de análise ou de comportamento
 - Acedemos aos teus contactos, câmara, microfone ou fotografias
 
 ---

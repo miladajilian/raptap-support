@@ -12,7 +12,6 @@ e-postadresser, telefonnumre eller posisjon.
 Vi:
 - viser **ingen** reklame
 - sporer deg **ikke** i eller utenfor appen
-- samler **ikke** inn analyse- eller atferdsdata
 - bruker **ikke** kontaktene, kameraet, mikrofonen eller bildene dine
 
 ---

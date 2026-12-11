@@ -12,7 +12,6 @@ direcciones de correo, números de teléfono o ubicación.
 **No**:
 - Mostramos anuncios
 - Te rastreamos dentro ni fuera de la app
-- Recopilamos datos analíticos ni de comportamiento
 - Accedemos a tus contactos, cámara, micrófono o fotos
 
 ---

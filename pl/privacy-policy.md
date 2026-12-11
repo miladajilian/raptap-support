@@ -12,7 +12,6 @@ imię, adres e-mail, numer telefonu czy lokalizacja.
 **Nie**:
 - wyświetlamy reklam
 - śledzimy cię w aplikacji ani poza nią
-- zbieramy danych analitycznych ani o zachowaniu
 - korzystamy z twoich kontaktów, aparatu, mikrofonu ani zdjęć
 
 ---

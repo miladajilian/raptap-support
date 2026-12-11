@@ -12,7 +12,6 @@ comme un nom, une adresse e-mail, un numéro de téléphone ou une localisation.
 Nous ne faisons **pas** :
 - d’affichage de publicités
 - de suivi dans ou en dehors de l’app
-- de collecte de statistiques ou de données de comportement
 - d’accès à tes contacts, à l’appareil photo, au micro ou à tes photos
 
 ---

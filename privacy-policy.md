@@ -14,7 +14,6 @@ such as names, email addresses, phone numbers or location.
 We do **not**:
 - Show ads
 - Track you inside or outside the app
-- Collect analytics or behavioral data
 - Access your contacts, camera, microphone or photos
 
 ---

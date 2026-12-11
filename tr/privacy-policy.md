@@ -12,7 +12,6 @@ saklamaz ve paylaşmaz.
 Şunları **yapmayız**:
 - Reklam göstermek
 - Seni uygulamanın içinde ya da dışında takip etmek
-- Analiz ya da davranış verisi toplamak
 - Kişilerine, kameraya, mikrofona ya da fotoğraflarına erişmek
 
 ---

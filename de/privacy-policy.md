@@ -12,7 +12,6 @@ E-Mail-Adressen, Telefonnummern oder Standorte.
 Wir:
 - zeigen **keine** Werbung
 - verfolgen dich **nicht** in oder außerhalb der App
-- erheben **keine** Analyse- oder Verhaltensdaten
 - greifen **nicht** auf Kontakte, Kamera, Mikrofon oder Fotos zu
 
 ---

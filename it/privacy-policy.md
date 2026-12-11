@@ -12,7 +12,6 @@ indirizzi email, numeri di telefono o posizione.
 **Non**:
 - mostriamo pubblicità
 - ti tracciamo dentro o fuori dall’app
-- raccogliamo dati statistici o di comportamento
 - accediamo a contatti, fotocamera, microfono o foto
 
 ---
