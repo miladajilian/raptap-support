@@ -10,7 +10,6 @@ _最后更新：2026 年 11 月 19 日_ · 本译文仅供参考，以 [英文�
 
 我们 **不会**：
 - 展示广告
-- 在 App 内外追踪你
 - 访问你的通讯录、相机、麦克风或照片
 
 ---
@@ -37,7 +36,7 @@ Raptap 提供一项可选的 **一次性购买**（“解锁全部”）。
 
 Raptap 使用 **RevenueCat** 确认购买并在你的设备上解锁游戏。
 RevenueCat 会收到验证购买所需的匿名购买信息（例如交易 ID 和匿名的 App 用户 ID）。这些信息与你的身份无关，
-不会用于追踪或广告。详情请见 [RevenueCat 隐私政策](https://www.revenuecat.com/privacy)。
+不会用于广告。详情请见 [RevenueCat 隐私政策](https://www.revenuecat.com/privacy)。
 
 ---
 

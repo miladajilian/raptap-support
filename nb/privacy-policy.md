@@ -11,7 +11,6 @@ e-postadresser, telefonnumre eller posisjon.
 
 Vi:
 - viser **ingen** reklame
-- sporer deg **ikke** i eller utenfor appen
 - bruker **ikke** kontaktene, kameraet, mikrofonen eller bildene dine
 
 ---
@@ -39,7 +38,7 @@ Alle betalinger håndteres av **Apples App Store**. Vi mottar eller lagrer **ing
 
 Raptap bruker **RevenueCat** til å bekrefte kjøpet og låse opp spillet på enhetene dine.
 RevenueCat mottar anonyme kjøpsopplysninger (som transaksjons-ID-er og en anonym app-bruker-ID) som trengs for å
-bekrefte kjøp. De er ikke knyttet til identiteten din og brukes ikke til sporing eller reklame.
+bekrefte kjøp. De er ikke knyttet til identiteten din og brukes ikke til reklame.
 Les mer i [RevenueCats personvernerklæring](https://www.revenuecat.com/privacy).
 
 ---

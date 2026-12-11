@@ -11,7 +11,6 @@ E-Mail-Adressen, Telefonnummern oder Standorte.
 
 Wir:
 - zeigen **keine** Werbung
-- verfolgen dich **nicht** in oder außerhalb der App
 - greifen **nicht** auf Kontakte, Kamera, Mikrofon oder Fotos zu
 
 ---
@@ -39,7 +38,7 @@ Alle Zahlungen wickelt der **Apple App Store** ab. Wir erhalten oder speichern *
 
 Raptap nutzt **RevenueCat**, um den Kauf zu bestätigen und das Spiel auf deinen Geräten freizuschalten.
 RevenueCat erhält anonyme Kaufinformationen (etwa Transaktions-IDs und eine anonyme App-Nutzer-ID), die zur Prüfung
-nötig sind. Sie sind nicht mit deiner Identität verknüpft und werden nicht für Tracking oder Werbung genutzt.
+nötig sind. Sie sind nicht mit deiner Identität verknüpft und werden nicht für Werbung genutzt.
 Mehr dazu in der [Datenschutzerklärung von RevenueCat](https://www.revenuecat.com/privacy).
 
 ---

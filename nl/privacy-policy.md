@@ -11,7 +11,6 @@ e-mailadressen, telefoonnummers of locatie.
 
 We:
 - tonen **geen** reclame
-- volgen je **niet** binnen of buiten de app
 - gebruiken **niet** je contacten, camera, microfoon of foto’s
 
 ---
@@ -39,7 +38,7 @@ Alle betalingen lopen via de **Apple App Store**. We ontvangen of bewaren **geen
 
 Raptap gebruikt **RevenueCat** om de aankoop te bevestigen en het spel op je apparaten te ontgrendelen.
 RevenueCat ontvangt anonieme aankoopgegevens (zoals transactie-ID’s en een anonieme app-gebruikers-ID) die nodig zijn
-om aankopen te controleren. Ze zijn niet aan je identiteit gekoppeld en worden niet gebruikt voor tracking of reclame.
+om aankopen te controleren. Ze zijn niet aan je identiteit gekoppeld en worden niet gebruikt voor reclame.
 Meer in het [privacybeleid van RevenueCat](https://www.revenuecat.com/privacy).
 
 ---

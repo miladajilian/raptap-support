@@ -11,7 +11,6 @@ saklamaz ve paylaşmaz.
 
 Şunları **yapmayız**:
 - Reklam göstermek
-- Seni uygulamanın içinde ya da dışında takip etmek
 - Kişilerine, kameraya, mikrofona ya da fotoğraflarına erişmek
 
 ---
@@ -39,7 +38,7 @@ Tüm ödemeler **Apple App Store** tarafından işlenir. Hiçbir ödeme bilgisin
 
 Raptap, satın almayı doğrulamak ve oyunun kilidini cihazlarında açmak için **RevenueCat** kullanır.
 RevenueCat, doğrulama için gereken anonim satın alma bilgilerini (işlem kimlikleri ve anonim bir uygulama kullanıcı
-kimliği gibi) alır. Bunlar kimliğinle ilişkilendirilmez ve takip ya da reklam için kullanılmaz.
+kimliği gibi) alır. Bunlar kimliğinle ilişkilendirilmez ve reklam için kullanılmaz.
 Daha fazla bilgi: [RevenueCat Gizlilik Politikası](https://www.revenuecat.com/privacy).
 
 ---
