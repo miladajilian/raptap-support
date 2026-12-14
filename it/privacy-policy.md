@@ -1,6 +1,6 @@
 # 🦖 Raptap – Informativa sulla privacy
 
-_Ultimo aggiornamento: 19 novembre 2026_ · Traduzione di cortesia; fa fede la [versione inglese](../privacy-policy.md).
+_Ultimo aggiornamento: 14 dicembre 2026_ · Traduzione di cortesia; fa fede la [versione inglese](../privacy-policy.md).
 
 ---
 
@@ -43,20 +43,30 @@ Maggiori informazioni nell’[Informativa sulla privacy di RevenueCat](https://w
 
 ---
 
-## 5. Privacy dei bambini
+## 5. Le nostre altre app
+
+Nella versione gratuita, le Impostazioni possono mostrare una piccola riga con **un’altra app che facciamo noi**. È una nostra app, non una pubblicità:
+- Il testo arriva insieme alle informazioni di acquisto che Raptap riceve già da **RevenueCat**.
+- L’immagine viene caricata dal nostro sito **GitHub Pages**. Come per qualsiasi pagina web, GitHub vede l’indirizzo IP del tuo dispositivo quando la carica.
+- Non c’è nessuna rete pubblicitaria, e non viene inviato nulla su di te.
+- Toccando la riga si apre l’**App Store**.
+
+---
+
+## 6. Privacy dei bambini
 
 Raptap è adatto a tutte le età e non raccoglie consapevolmente dati personali, nemmeno di bambini sotto i 13 anni.
 Se pensi che un bambino ci abbia inviato dati personali via email, contattaci e li cancelleremo.
 
 ---
 
-## 6. Modifiche
+## 7. Modifiche
 
 Possiamo aggiornare questa informativa quando l’app cambia. La versione in vigore è sempre su questa pagina, con la data in alto.
 
 ---
 
-## 7. Contatti
+## 8. Contatti
 
 Domande su questa informativa? Scrivici a:
 📧 **[raptapgame@gmail.com](mailto:raptapgame@gmail.com)**

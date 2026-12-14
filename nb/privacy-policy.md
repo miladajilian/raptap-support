@@ -1,6 +1,6 @@
 # 🦖 Raptap – Personvernerklæring
 
-_Sist oppdatert: 19. november 2026_ · Oversettelse til orientering; den [engelske versjonen](../privacy-policy.md) gjelder.
+_Sist oppdatert: 14. desember 2026_ · Oversettelse til orientering; den [engelske versjonen](../privacy-policy.md) gjelder.
 
 ---
 
@@ -43,20 +43,30 @@ Les mer i [RevenueCats personvernerklæring](https://www.revenuecat.com/privacy)
 
 ---
 
-## 5. Barns personvern
+## 5. Mer fra oss
+
+I gratisversjonen kan Innstillinger vise en liten rad med **en annen app vi har laget**. Det er vår egen app, ikke en annonse:
+- Teksten kommer sammen med kjøpsinformasjonen Raptap allerede får fra **RevenueCat**.
+- Bildet lastes fra vår **GitHub Pages**-side. Som med alle nettsider ser GitHub IP-adressen til enheten din når bildet lastes.
+- Det finnes ikke noe annonsenettverk, og ingenting om deg blir sendt.
+- Trykker du på raden, åpnes **App Store**.
+
+---
+
+## 6. Barns personvern
 
 Raptap passer for alle aldre og samler ikke bevisst inn personopplysninger fra noen, heller ikke barn under 13 år.
 Hvis du tror et barn har sendt oss personopplysninger på e-post, kontakt oss, så sletter vi dem.
 
 ---
 
-## 6. Endringer
+## 7. Endringer
 
 Vi kan oppdatere erklæringen når appen endres. Den gjeldende versjonen står alltid på denne siden, med dato øverst.
 
 ---
 
-## 7. Kontakt
+## 8. Kontakt
 
 Spørsmål om erklæringen? Skriv til:
 📧 **[raptapgame@gmail.com](mailto:raptapgame@gmail.com)**

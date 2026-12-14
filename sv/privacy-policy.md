@@ -1,6 +1,6 @@
 # 🦖 Raptap – Integritetspolicy
 
-_Senast uppdaterad: 19 november 2026_ · Översättning för information; den [engelska versionen](../privacy-policy.md) gäller.
+_Senast uppdaterad: 14 december 2026_ · Översättning för information; den [engelska versionen](../privacy-policy.md) gäller.
 
 ---
 
@@ -43,20 +43,30 @@ Läs mer i [RevenueCats integritetspolicy](https://www.revenuecat.com/privacy).
 
 ---
 
-## 5. Barns integritet
+## 5. Mer från oss
+
+I gratisversionen kan Inställningar visa en liten rad för **en annan app som vi gör**. Det är vår egen app, inte en annons:
+- Texten följer med köpinformationen som Raptap redan får från **RevenueCat**.
+- Bilden laddas från vår **GitHub Pages**-sida. Som för alla webbsidor ser GitHub din enhets IP-adress när bilden laddas.
+- Det finns inget annonsnätverk, och inget om dig skickas.
+- Om du trycker på raden öppnas **App Store**.
+
+---
+
+## 6. Barns integritet
 
 Raptap passar alla åldrar och samlar inte medvetet in personuppgifter från någon, inte heller från barn under 13 år.
 Om du tror att ett barn har mejlat oss personuppgifter, kontakta oss så raderar vi dem.
 
 ---
 
-## 6. Ändringar
+## 7. Ändringar
 
 Vi kan uppdatera policyn när appen ändras. Den gällande versionen finns alltid på den här sidan, med datum överst.
 
 ---
 
-## 7. Kontakt
+## 8. Kontakt
 
 Frågor om policyn? Mejla oss på:
 📧 **[raptapgame@gmail.com](mailto:raptapgame@gmail.com)**

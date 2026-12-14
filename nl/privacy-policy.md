@@ -1,6 +1,6 @@
 # 🦖 Raptap – Privacybeleid
 
-_Laatst bijgewerkt: 19 november 2026_ · Vertaling ter informatie; de [Engelse versie](../privacy-policy.md) is leidend.
+_Laatst bijgewerkt: 14 december 2026_ · Vertaling ter informatie; de [Engelse versie](../privacy-policy.md) is leidend.
 
 ---
 
@@ -43,20 +43,30 @@ Meer in het [privacybeleid van RevenueCat](https://www.revenuecat.com/privacy).
 
 ---
 
-## 5. Privacy van kinderen
+## 5. Meer van ons
+
+In de gratis versie kan Instellingen één kleine regel tonen voor **een andere app van ons**. Het is onze eigen app, geen advertentie:
+- De tekst komt mee met de aankoopinformatie die Raptap al van **RevenueCat** krijgt.
+- De afbeelding wordt geladen vanaf onze **GitHub Pages**-site. Zoals bij elke webpagina ziet GitHub daarbij het IP-adres van je apparaat.
+- Er is geen advertentienetwerk, en er wordt niets over jou verstuurd.
+- Tikken op de regel opent de **App Store**.
+
+---
+
+## 6. Privacy van kinderen
 
 Raptap is geschikt voor alle leeftijden en verzamelt niet bewust persoonsgegevens, ook niet van kinderen onder de 13.
 Denk je dat een kind ons per e-mail persoonsgegevens heeft gestuurd, neem dan contact op en we verwijderen ze.
 
 ---
 
-## 6. Wijzigingen
+## 7. Wijzigingen
 
 We kunnen dit beleid aanpassen als de app verandert. De actuele versie staat altijd op deze pagina, met de datum bovenaan.
 
 ---
 
-## 7. Contact
+## 8. Contact
 
 Vragen over dit beleid? Mail ons op:
 📧 **[raptapgame@gmail.com](mailto:raptapgame@gmail.com)**

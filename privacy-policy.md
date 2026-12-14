@@ -1,6 +1,6 @@
 # 🦖 Raptap – Privacy Policy
 
-_Last updated: December 10, 2026_
+_Last updated: December 14, 2026_
 
 **Other languages:** [Español](es/privacy-policy.md) · [Français](fr/privacy-policy.md) · [Deutsch](de/privacy-policy.md) · [Italiano](it/privacy-policy.md) · [Português (Brasil)](pt-BR/privacy-policy.md) · [Português (Portugal)](pt-PT/privacy-policy.md) · [Nederlands](nl/privacy-policy.md) · [Svenska](sv/privacy-policy.md) · [Dansk](da/privacy-policy.md) · [Norsk](nb/privacy-policy.md) · [Polski](pl/privacy-policy.md) · [Türkçe](tr/privacy-policy.md) · [Русский](ru/privacy-policy.md) · [日本語](ja/privacy-policy.md) · [한국어](ko/privacy-policy.md) · [简体中文](zh-Hans/privacy-policy.md) · [繁體中文](zh-Hant/privacy-policy.md) · [العربية](ar/privacy-policy.md)
 
@@ -45,7 +45,17 @@ For more information, see [RevenueCat's Privacy Policy](https://www.revenuecat.c
 
 ---
 
-## 5. Children's Privacy
+## 5. More from Us
+
+In the free version, Settings may show one small row for **another app we make**. It is our own app, not an ad:
+- Its text comes with the purchase information Raptap already gets from **RevenueCat**.
+- Its picture is loaded from our **GitHub Pages** site. Like any web page, GitHub sees your device's IP address when the picture loads.
+- There is no ad network, and nothing about you is sent.
+- Tapping the row opens the **App Store**.
+
+---
+
+## 6. Children's Privacy
 
 Raptap is suitable for all ages and does not knowingly collect any personal information from anyone,
 including children under 13. If you believe a child has sent us personal information by email,
@@ -53,14 +63,14 @@ contact us and we will delete it.
 
 ---
 
-## 6. Changes to This Policy
+## 7. Changes to This Policy
 
 We may update this Privacy Policy when the app changes. The current version is always on this page,
 with its date at the top.
 
 ---
 
-## 7. Contact Us
+## 8. Contact Us
 
 Questions about this policy? Email us at:
 📧 **[raptapgame@gmail.com](mailto:raptapgame@gmail.com)**

@@ -1,6 +1,6 @@
 # 🦖 Raptap – Gizlilik Politikası
 
-_Son güncelleme: 19 Kasım 2026_ · Bilgi amaçlı çeviridir; geçerli olan [İngilizce sürümdür](../privacy-policy.md).
+_Son güncelleme: 14 Aralık 2026_ · Bilgi amaçlı çeviridir; geçerli olan [İngilizce sürümdür](../privacy-policy.md).
 
 ---
 
@@ -43,20 +43,30 @@ Daha fazla bilgi: [RevenueCat Gizlilik Politikası](https://www.revenuecat.com/p
 
 ---
 
-## 5. Çocukların gizliliği
+## 5. Diğer uygulamalarımız
+
+Ücretsiz sürümde Ayarlar'da **yaptığımız başka bir uygulama** için küçük bir satır görünebilir. Bu bizim kendi uygulamamızdır, reklam değildir:
+- Metni, uygulamanın zaten **RevenueCat**'ten aldığı satın alma bilgileriyle birlikte gelir.
+- Resmi, **GitHub Pages** sitemizden yüklenir. Her web sayfasında olduğu gibi, resim yüklenirken GitHub cihazının IP adresini görür.
+- Reklam ağı yoktur; seninle ilgili hiçbir şey gönderilmez.
+- Satıra dokunduğunda **App Store** açılır.
+
+---
+
+## 6. Çocukların gizliliği
 
 Raptap her yaşa uygundur ve 13 yaşından küçük çocuklar dahil kimseden bilerek kişisel bilgi toplamaz. Bir çocuğun
 bize e-postayla kişisel bilgi gönderdiğini düşünüyorsan bize yaz, silelim.
 
 ---
 
-## 6. Değişiklikler
+## 7. Değişiklikler
 
 Uygulama değiştiğinde bu politikayı güncelleyebiliriz. Güncel sürüm, üstte tarihiyle birlikte her zaman bu sayfadadır.
 
 ---
 
-## 7. İletişim
+## 8. İletişim
 
 Bu politika hakkında sorun mu var? Bize yaz:
 📧 **[raptapgame@gmail.com](mailto:raptapgame@gmail.com)**
